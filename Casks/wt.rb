@@ -14,22 +14,22 @@ cask "wt" do
   on_macos do
     on_intel do
       url "https://github.com/jonioliveira/wt/releases/download/v#{version}/wt_darwin_amd64.tar.gz"
-      sha256 "012a25aac7f95c95ad7288a3ef990d076cd5c50ba6b4690e8fcad34135d01823"
+      sha256 "d318e36c7ac02fa07cc4d58848b05d3efc82d611afd71c4860bdda2984424fde"
     end
     on_arm do
       url "https://github.com/jonioliveira/wt/releases/download/v#{version}/wt_darwin_arm64.tar.gz"
-      sha256 "f2a7c61c2fff45ecca9de492384e2676929813ea0c049536a2bed407f0927191"
+      sha256 "cea666effc2614a60a919762d61d11587c6e26c9925a1cdbd192caf7ff21c26c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/jonioliveira/wt/releases/download/v#{version}/wt_linux_amd64.tar.gz"
-      sha256 "1a520bcb98a103a498392d14286bb9e5b301c5469a3becfda8d362f8708a899b"
+      sha256 "30fb711653397e1c28fd1dc91ee2e1e8f142d50bdd8b7a6c2b47aebba0e5757b"
     end
     on_arm do
       url "https://github.com/jonioliveira/wt/releases/download/v#{version}/wt_linux_arm64.tar.gz"
-      sha256 "6e2eaadef0afaf8f1815bbdbab854e4076728e1043aadc0dd880b3ebc90b54d1"
+      sha256 "dbe2db7161244677edca8050767ac650cbc918acad85d2c5d9dfeba85f4582da"
     end
   end
 
